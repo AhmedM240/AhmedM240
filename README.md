@@ -61,7 +61,7 @@ A memory diagram learning tool that checks how students draw Python's stack, hea
 </table>
 
 <!-- chained-today:start -->
-**Today's [Chained](https://playchained.me) · #97** &nbsp; `B` → `C` → `P` → `P` &nbsp; <sub>4 words, first letters only · [solve it](https://playchained.me)</sub>
+**Today's [Chained](https://playchained.me) · #98** &nbsp; `W` → `F` → `O` → `S` &nbsp; <sub>4 words, first letters only · [solve it](https://playchained.me)</sub>
 <!-- chained-today:end -->
 
 ## Toolbox
